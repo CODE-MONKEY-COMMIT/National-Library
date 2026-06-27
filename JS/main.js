@@ -15,12 +15,15 @@ depth2Items.forEach((item) => {
 const headerEffect = () => {
   const header = document.querySelector('#header');
   let lastScrollTop = 0;
+  const headerHeight = header.offsetHeight;
 
   window.addEventListener('scroll', () => {
     const currentScroll =
       window.pageYOffset || document.documentElement.scrollTop;
 
-    if (currentScroll > lastScrollTop) {
+    if (currentScroll < 0) return;
+
+    if (currentScroll > headerHeight && currentScroll > lastScrollTop) {
       header.classList.add('hide');
     } else {
       header.classList.remove('hide');

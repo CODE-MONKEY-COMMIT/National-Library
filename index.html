@@ -843,63 +843,71 @@
               <ul class="favorite__list">
                 <li class="favorite__item">
                   <a href="">
-                    <i></i>
+                    <i class="fa-solid fa-book-open-reader"></i>
                     디지털도서관 예약
                   </a>
                 </li>
                 <li class="favorite__item">
                   <a href="">
-                    <i></i>
+                    <i class="fa-solid fa-briefcase"></i>
                     자료신청 안내
                   </a>
                 </li>
                 <li class="favorite__item">
                   <a href="">
-                    <i></i>
+                    <i class="fa-solid fa-eye"></i>
                     온라인 견학
                   </a>
                 </li>
                 <li class="favorite__item">
                   <a href="">
-                    <i></i>
+                    <i class="fa-solid fa-chalkboard-user"></i>
                     디지털 미디어 창작 활용 교육
                   </a>
                 </li>
                 <li class="favorite__item">
                   <a href="">
-                    <i></i>
+                    <i class="fa-solid fa-utensils"></i>
                     식당
                   </a>
                 </li>
                 <li class="favorite__item">
                   <a href="">
-                    <i></i>
+                    <i class="fa-solid fa-location-dot"></i>
                     찾아오시는 길
                   </a>
                 </li>
                 <li class="favorite__item">
                   <a href="">
-                    <i></i>
+                    <i class="fa-solid fa-file-lines"></i>
                     소장자료
                   </a>
                 </li>
                 <li class="favorite__item">
                   <a href="">
-                    <i></i>
+                    <i class="fa-solid fa-book-bookmark"></i>
                     신착도서
                   </a>
                 </li>
               </ul>
             </div>
             <div class="searchbox">
-              <label for="book_search">책 검색</label>
-              <input
-                type="text"
-                id="book_search"
-                name="book_search"
-                placeholder="검색어를 입력하세요"
-              />
-              <input type="submit" value="검색" />
+              <p class="searchbox__title">
+                <span>국립중앙도서관</span>에서<br />원하는 책을 찾아보세요.
+              </p>
+              <div class="searchbox__input">
+                <label for="book_search">책 검색</label>
+                <input
+                  type="text"
+                  id="book_search"
+                  name="book_search"
+                  class="book_search"
+                  placeholder="검색어를 입력하세요"
+                />
+                <button class="book_search_submit" type="submit">
+                  <i class="fa-solid fa-arrow-right"></i>검색
+                </button>
+              </div>
             </div>
           </div>
         </section>
@@ -908,7 +916,7 @@
             <div class="books__top">
               <h2 class="books__head">오늘의 책</h2>
               <ul class="books__category">
-                <li class="books__category__item">
+                <li class="books__category__item active">
                   <a href="">신착자료</a>
                 </li>
                 <li class="books__category__item">
@@ -921,27 +929,36 @@
                   <a href="">WEB DB</a>
                 </li>
               </ul>
-              <a href="">더보기 <i></i></a>
             </div>
             <div class="books__division">
               <div class="books__info">
                 <span class="books__detail">신착자료</span>
                 <span class="books__title">월든</span>
                 <span class="books__writer">헨리 데이비드 소로우</span>
-                <a href="" class="books_more">자세히보기</a>
+                <p class="books__text">
+                  "가난하게 사는 것이 내 계획은 아니었다. 나는 다만 생계를
+                  꾸리는 데 너무 많은 시간을 허비하며살고 싶지 않았다. "
+                </p>
+                <a href="" class="books__info__more"
+                  >자세히보기 <i class="fa-solid fa-arrow-right"></i
+                ></a>
               </div>
               <div class="book__3d">
                 <div class="book__3d__wrap" id="book__3d__wrap">
                   <div class="book-side front">
-                    <img id="main-img" src=".jpg" alt="월든 책 표지" />
-                    <span class="new">NEW</span>
+                    <img
+                      id="main-img"
+                      src="./Images/main/book_cover01.png"
+                      class="book__3d__cover"
+                      alt="월든 책 표지"
+                    />
                   </div>
                   <div class="book-side spine"></div>
                 </div>
                 <div class="book-shadow"></div>
               </div>
               <ol class="book__selector">
-                <li class="book__selector__item">
+                <li class="book__selector__item active">
                   <a href="">
                     <p class="books__title2">월든</p>
                     <p class="books__writer2">헨리 데이비드 소로우</p>
@@ -959,8 +976,17 @@
                     <p class="books__writer2">알베르 카뮈</p>
                   </a>
                 </li>
+                <li class="book__selector__item">
+                  <a href="">
+                    <p class="books__title2">자유론</p>
+                    <p class="books__writer2">존 스튜어트 밀</p>
+                  </a>
+                </li>
               </ol>
             </div>
+            <a href="" class="books__more"
+              >더보기 <i class="fa-solid fa-square-plus"></i
+            ></a>
           </div>
         </section>
         <section class="board" id="board">
