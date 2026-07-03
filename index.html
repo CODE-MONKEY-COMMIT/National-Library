@@ -4,27 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>국립중앙도서관</title>
-    <!-- Font -->
     <link
       rel="stylesheet"
       as="style"
       crossorigin
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"
     />
-    <!--아이콘-->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-    <!-- 스와이퍼 -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
     />
-    <!-- css -->
     <link rel="stylesheet" href="./CSS/reset.css" />
     <link rel="stylesheet" href="./CSS/common.css" />
-    <link rel="stylesheet" href="./CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/main.css" />
   </head>
   <body>
     <div class="wrap">
@@ -40,23 +36,32 @@
           </div>
           <h1 class="header__logo">
             <a href="#"
-              ><img src="./Images/main/main_logo.png" alt="국립중앙도서관 로고"
+              ><img
+                src="./Images/main/main_logo.png"
+                alt="국립중앙도서관 로고"
+                class="main_logo" />
+              <img
+                src="./Images/main/footer_logo.png"
+                alt="국립중앙도서관 로고"
+                class="mobile_logo"
             /></a>
           </h1>
           <div class="gnb__depth1">
             <button class="gnb__button">메뉴 열기</button>
             <ul class="gnb__depth1__list">
               <!-- 자료검색 -->
-              <li class="gnb__depth1__item">
-                <a href="#" class="gnb__depth1__link">자료검색</a>
-                <div class="gnb__depth2">
+              <li class="gnb__depth1__item gnb__item">
+                <a href="#" class="gnb__depth1__link gnb__link">자료검색</a>
+                <div class="gnb__depth2 gnb__sub__content">
                   <ul class="gnb__depth2__list">
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">소장자료</a>
+                    <li class="gnb__depth2__item gnb__item">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >소장자료</a
+                      >
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">Web DB</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link">Web DB</a>
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">통합검색</a>
@@ -70,36 +75,31 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link"
+                    <li class="gnb__depth2__item gnb__item">
+                      <a href="#" class="gnb__depth2__link gnb__link"
                         >지식정보 통합검색</a
                       >
                     </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">오아시스(OASIS)</a>
+                    <li class="gnb__depth2__item gnb__item">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >오아시스(OASIS)</a
+                      >
                     </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link"
+                    <li class="gnb__depth2__item gnb__item">
+                      <a href="#" class="gnb__depth2__link gnb__link"
                         >OAK국가리포지터리</a
                       >
                     </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">국가서지 LOD</a>
-                    </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">국가자료종합목록</a>
-                    </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">국가전자도서관</a>
-                    </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link"
+                    <li class="gnb__depth2__item gnb__item">
+                      <a href="#" class="gnb__depth2__link gnb__link"
                         >한국고문헌종합목록</a
                       >
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">근대문학종합목록</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >근대문학종합목록</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -117,24 +117,20 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">본문검색 서비스</a>
-                    </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">디지털화 자료</a>
-                    </li>
                   </ul>
                 </div>
               </li>
 
               <!-- 컬렉션 -->
-              <li class="gnb__depth1__item">
-                <a href="#" class="gnb__depth1__link">컬렉션</a>
-                <div class="gnb__depth2">
+              <li class="gnb__depth1__item gnb__item">
+                <a href="#" class="gnb__depth1__link gnb__link">컬렉션</a>
+                <div class="gnb__depth2 gnb__sub__content">
                   <ul class="gnb__depth2__list">
-                    <li class="gnb__depth2__item has active">
-                      <a href="#" class="gnb__depth2__link">신착·추천</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >신착·추천</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">신착도서</a>
@@ -167,9 +163,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">디지털 컬렉션</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >디지털 컬렉션</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -202,9 +200,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">발간자료</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >발간자료</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -279,13 +279,15 @@
               </li>
 
               <!-- 도서관 서비스 -->
-              <li class="gnb__depth1__item">
-                <a href="#" class="gnb__depth1__link">도서관 서비스</a>
-                <div class="gnb__depth2">
+              <li class="gnb__depth1__item gnb__item">
+                <a href="#" class="gnb__depth1__link gnb__link"
+                  >도서관 서비스</a
+                >
+                <div class="gnb__depth2 gnb__sub__content">
                   <ul class="gnb__depth2__list">
-                    <li class="gnb__depth2__item has active">
-                      <a href="#" class="gnb__depth2__link">이용자</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link">이용자</a>
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -319,9 +321,9 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">사서</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link">사서</a>
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">사서교육</a>
@@ -344,9 +346,9 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">출판사</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link">출판사</a>
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -361,13 +363,17 @@
               </li>
 
               <!-- 교육·문화행사 -->
-              <li class="gnb__depth1__item">
-                <a href="#" class="gnb__depth1__link">교육·문화행사</a>
-                <div class="gnb__depth2">
+              <li class="gnb__depth1__item gnb__item">
+                <a href="#" class="gnb__depth1__link gnb__link"
+                  >교육·문화행사</a
+                >
+                <div class="gnb__depth2 gnb__sub__content">
                   <ul class="gnb__depth2__list">
-                    <li class="gnb__depth2__item has active">
-                      <a href="#" class="gnb__depth2__link">교육프로그램</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >교육프로그램</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -387,9 +393,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">문화행사</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >문화행사</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">영화 상영</a>
@@ -402,9 +410,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">전시·체험</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >전시·체험</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">전시</a>
@@ -425,13 +435,15 @@
               </li>
 
               <!-- 도서관 이용 -->
-              <li class="gnb__depth1__item">
-                <a href="#" class="gnb__depth1__link">도서관 이용</a>
-                <div class="gnb__depth2">
+              <li class="gnb__depth1__item gnb__item">
+                <a href="#" class="gnb__depth1__link gnb__link">도서관 이용</a>
+                <div class="gnb__depth2 gnb__sub__content">
                   <ul class="gnb__depth2__list">
-                    <li class="gnb__depth2__item has active">
-                      <a href="#" class="gnb__depth2__link">이용안내</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >이용안내</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">이용시간</a>
@@ -460,9 +472,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">자료상담·신청</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >자료상담·신청</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">자료상담</a>
@@ -485,12 +499,16 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">도서관 일정</a>
+                    <li class="gnb__depth2__item gnb__item">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >도서관 일정</a
+                      >
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">편의시설</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >편의시설</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">식당</a>
@@ -512,9 +530,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">신청·참여</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >신청·참여</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -540,9 +560,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">자주하는 질문</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >자주하는 질문</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">본관</a>
@@ -555,24 +577,30 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">오류신고</a>
+                    <li class="gnb__depth2__item gnb__item">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >오류신고</a
+                      >
                     </li>
-                    <li class="gnb__depth2__item">
-                      <a href="#" class="gnb__depth2__link">분실물찾기</a>
+                    <li class="gnb__depth2__item gnb__item">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >분실물찾기</a
+                      >
                     </li>
                   </ul>
                 </div>
               </li>
 
               <!-- 도서관 소개 -->
-              <li class="gnb__depth1__item">
-                <a href="#" class="gnb__depth1__link">도서관 소개</a>
-                <div class="gnb__depth2">
+              <li class="gnb__depth1__item gnb__item">
+                <a href="#" class="gnb__depth1__link gnb__link">도서관 소개</a>
+                <div class="gnb__depth2 gnb__sub__content">
                   <ul class="gnb__depth2__list">
-                    <li class="gnb__depth2__item has active">
-                      <a href="#" class="gnb__depth2__link">국립중앙도서관</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >국립중앙도서관</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -612,9 +640,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">소속도서관</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >소속도서관</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -629,9 +659,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">도서관 협력</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >도서관 협력</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -666,9 +698,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">도서관 홍보</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >도서관 홍보</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">보도자료</a>
@@ -695,9 +729,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">도서관 소식</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >도서관 소식</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link">공지공고</a>
@@ -714,9 +750,11 @@
                         </ul>
                       </div>
                     </li>
-                    <li class="gnb__depth2__item has">
-                      <a href="#" class="gnb__depth2__link">정보공개</a>
-                      <div class="gnb__depth3">
+                    <li class="gnb__depth2__item gnb__item has">
+                      <a href="#" class="gnb__depth2__link gnb__link"
+                        >정보공개</a
+                      >
+                      <div class="gnb__depth3 gnb__sub__content">
                         <ul class="gnb__depth3__list">
                           <li class="gnb__depth3__item">
                             <a href="#" class="gnb__depth3__link"
@@ -767,7 +805,7 @@
                   <a
                     href=""
                     style="
-                      background-image: url(./Images/main/visual_image01.png);
+                      background-image: url(./Images/main/visual_image02.jpg);
                     "
                   ></a>
                 </li>
@@ -775,7 +813,7 @@
                   <a
                     href=""
                     style="
-                      background-image: url(./Images/main/visual_image01.png);
+                      background-image: url(./Images/main/visual_image03.jpg);
                     "
                   ></a>
                 </li>
@@ -783,7 +821,7 @@
                   <a
                     href=""
                     style="
-                      background-image: url(./Images/main/visual_image01.png);
+                      background-image: url(./Images/main/visual_image02.jpg);
                     "
                   ></a>
                 </li>
@@ -831,7 +869,9 @@
                 </ul>
               </div>
               <div class="schedule__link">
-                <a href=""><i class="fa-solid fa-plus"></i>더보기</a>
+                <a href="" aria-label="더보기"
+                  ><i class="fa-solid fa-plus"></i
+                ></a>
               </div>
             </div>
           </div>
@@ -904,8 +944,12 @@
                   class="book_search"
                   placeholder="검색어를 입력하세요"
                 />
-                <button class="book_search_submit" type="submit">
-                  <i class="fa-solid fa-arrow-right"></i>검색
+                <button
+                  class="book_search_submit"
+                  type="submit"
+                  aria-label="검색"
+                >
+                  <i class="fa-solid fa-arrow-right"></i>
                 </button>
               </div>
             </div>
@@ -916,7 +960,7 @@
             <div class="books__top">
               <h2 class="books__head">오늘의 책</h2>
               <ul class="books__category">
-                <li class="books__category__item active">
+                <li class="books__category__item new active">
                   <a href="">신착자료</a>
                 </li>
                 <li class="books__category__item">
@@ -936,8 +980,8 @@
                 <span class="books__title">월든</span>
                 <span class="books__writer">헨리 데이비드 소로우</span>
                 <p class="books__text">
-                  "가난하게 사는 것이 내 계획은 아니었다. 나는 다만 생계를
-                  꾸리는 데 너무 많은 시간을 허비하며살고 싶지 않았다. "
+                  자연 속에서 극도로 단순한 삶을 실현하며, 물질문명을 벗어나
+                  인간 본연의 자유와 삶의 진정한 의미를 탐색한 수필집
                 </p>
                 <a href="" class="books__info__more"
                   >자세히보기 <i class="fa-solid fa-arrow-right"></i
@@ -960,26 +1004,8 @@
               <ol class="book__selector">
                 <li class="book__selector__item active">
                   <a href="">
-                    <p class="books__title2">월든</p>
-                    <p class="books__writer2">헨리 데이비드 소로우</p>
-                  </a>
-                </li>
-                <li class="book__selector__item">
-                  <a href="">
-                    <p class="books__title2">세이노의 가르침</p>
-                    <p class="books__writer2">세이노</p>
-                  </a>
-                </li>
-                <li class="book__selector__item">
-                  <a href="">
-                    <p class="books__title2">시지프 신화</p>
-                    <p class="books__writer2">알베르 카뮈</p>
-                  </a>
-                </li>
-                <li class="book__selector__item">
-                  <a href="">
-                    <p class="books__title2">자유론</p>
-                    <p class="books__writer2">존 스튜어트 밀</p>
+                    <p class="books__title2"></p>
+                    <p class="books__writer2"></p>
                   </a>
                 </li>
               </ol>
@@ -991,119 +1017,249 @@
         </section>
         <section class="board" id="board">
           <div class="section__inner">
-            <div class="notice">
-              <ul class="notice__category">
-                <li class="notice__category__title">
-                  <a href="">공지사항</a>
-                </li>
-                <li class="notice__category__title">
-                  <a href="">행사안내</a>
-                </li>
-                <li class="notice__category__title">
-                  <a href="">인재채용</a>
-                </li>
-              </ul>
-              <ul class="notice__list">
-                <li class="notice__item">
-                  <a href="">
-                    <span class="notice__title"
-                      >제20회 도서관 혁신 아이디어 및 우수 현장사례 공모</span
-                    >
-                    <span class="notice__date">2026.06.17</span>
-                  </a>
-                </li>
-                <li class="notice__item">
-                  <a href="">
-                    <span class="notice__title"
-                      >제20회 도서관 혁신 아이디어 및 우수 현장사례 공모</span
-                    >
-                    <span class="notice__date">2026.06.17</span>
-                  </a>
-                </li>
-                <li class="notice__item">
-                  <a href="">
-                    <span class="notice__title"
-                      >제20회 도서관 혁신 아이디어 및 우수 현장사례 공모</span
-                    >
-                    <span class="notice__date">2026.06.17</span>
-                  </a>
-                </li>
-                <li class="notice__item">
-                  <a href="">
-                    <span class="notice__title"
-                      >제20회 도서관 혁신 아이디어 및 우수 현장사례 공모</span
-                    >
-                    <span class="notice__date">2026.06.17</span>
-                  </a>
-                </li>
-              </ul>
-              <a href="" class="notice__more">더보기</a>
-            </div>
-            <div class="news">
-              <ul class="news__category">
-                <li class="news__category__title">
-                  <a href="">보도자료</a>
-                </li>
-                <li class="news__category__title">
-                  <a href="">뉴스</a>
-                </li>
-              </ul>
-              <div class="news__content">
-                <div class="news__content__unit">
-                  <img src="" alt="보도자료 섬네일 사진" />
-                  <div class="news__info">
-                    <p class="news__title">
-                      인공지능 시대, 미래 도서관의 길을 묻다
-                    </p>
-                    <span>2026.06.18</span>
-                  </div>
+            <h2>도서관 소식</h2>
+            <div class="board__box">
+              <div class="notice board__content">
+                <ul class="notice__category board__category">
+                  <li
+                    class="notice__category__item board__category__item active"
+                  >
+                    <a href="">공지사항</a>
+                  </li>
+                  <li class="notice__category__item board__category__item">
+                    <a href="">행사안내</a>
+                  </li>
+                  <li class="notice__category__item board__category__item">
+                    <a href="">인재채용</a>
+                  </li>
+                </ul>
+                <div class="notice__panel board__panel active">
+                  <ul class="notice__list">
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >제20회 도서관 혁신 아이디어 및 우수 현장사례
+                          공모</span
+                        >
+                        <span class="notice__date">2026.06.17</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >일부 전자구역 제한 안내</span
+                        >
+                        <span class="notice__date">2026.06.15</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >실감체험관 테마 해설 프로그램 '실감수다' 안내</span
+                        >
+                        <span class="notice__date">2026.06.14</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >[미디어 리터러시] 연구자를 위한 그래프 DB</span
+                        >
+                        <span class="notice__date">2026.06.09</span>
+                      </a>
+                    </li>
+                  </ul>
+                  <a href="" class="board__more" aria-label="더보기"></a>
                 </div>
-                <div class="news__content__unit">
-                  <img src="" alt="뉴스 섬네일 사진" />
-                  <div class="news__info">
-                    <p class="news__title">
-                      인공지능 시대, 미래 도서관의 길을 묻다
-                    </p>
-                    <span>2026.06.18</span>
+                <div class="notice__panel board__panel">
+                  <ul class="notice__list">
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >[문화행사] 7월 저자 초청 북토크: 자연과 인간의
+                          공존</span
+                        >
+                        <span class="notice__date">2026.06.25</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >[특별기획] 근대 문학 초판본 전시회 안내
+                          ('26.07.01~07.15)</span
+                        >
+                        <span class="notice__date">2026.06.22</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >[어린이] 여름방학 맞이 독서 캠프 참가자 모집</span
+                        >
+                        <span class="notice__date">2026.06.18</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >제5회 도서관 야간 음악회: 한여름 밤의 클래식
+                          사운드</span
+                        >
+                        <span class="notice__date">2026.06.12</span>
+                      </a>
+                    </li>
+                  </ul>
+                  <a href="" class="board__more" aria-label="더보기"></a>
+                </div>
+                <div class="notice__panel board__panel">
+                  <ul class="notice__list">
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >2026년도 하반기 정기 직원(사서직) 공개채용 공고</span
+                        >
+                        <span class="notice__date">2026.06.26</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >[계약직] 디지털 아카이브 구축 전담 인력 채용
+                          공고</span
+                        >
+                        <span class="notice__date">2026.06.20</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >여름방학 대학생 근로장학생 최종 선발 결과 안내</span
+                        >
+                        <span class="notice__date">2026.06.15</span>
+                      </a>
+                    </li>
+                    <li class="notice__item">
+                      <a href="">
+                        <span class="notice__title"
+                          >[재공고] 주말 자료실 대체인력 채용 공고</span
+                        >
+                        <span class="notice__date">2026.06.05</span>
+                      </a>
+                    </li>
+                  </ul>
+                  <a href="" class="board__more" aria-label="더보기"></a>
+                </div>
+              </div>
+
+              <div class="news board__content">
+                <ul class="news__category board__category">
+                  <li class="news__category__item board__category__item active">
+                    <a href="">보도자료</a>
+                  </li>
+                  <li class="news__category__item board__category__item">
+                    <a href="">뉴스</a>
+                  </li>
+                </ul>
+                <div class="news__content">
+                  <div class="news__content__unit board__panel active">
+                    <a href="" class="news__link">
+                      <img
+                        src="./Images/main/news_thumbnail01.png"
+                        alt="보도자료 섬네일 사진"
+                      />
+                      <div class="news__info">
+                        <p class="news__title">
+                          인공지능 시대, 미래 도서관의 길을 묻다
+                        </p>
+                        <span>2026.06.18</span>
+                      </div>
+                    </a>
+                    <a href="" class="board__more" aria-label="더보기"></a>
+                  </div>
+                  <div class="news__content__unit board__panel">
+                    <a href="" class="news__link">
+                      <img
+                        src="./Images/main/news_thumbnail02.png"
+                        alt="뉴스 섬네일 사진"
+                      />
+                      <div class="news__info">
+                        <p class="news__title">
+                          인공지능 시대, 미래 도서관의 길을 묻다
+                        </p>
+                        <span>2026.06.18</span>
+                      </div>
+                    </a>
+                    <a href="" class="board__more" aria-label="더보기"></a>
                   </div>
                 </div>
               </div>
-              <a href="" class="news__more">더보기</a>
             </div>
           </div>
         </section>
+
         <section class="social" id="social">
           <div class="section__inner">
+            <h2>도서관 SNS</h2>
             <div class="sns">
               <ul class="sns__list">
-                <li class="sns__item"><a href="">페이스북</a></li>
-                <li class="sns__item"><a href="">X</a></li>
-                <li class="sns__item"><a href="">네이버 블로그</a></li>
-                <li class="sns__item"><a href="">카카오채널</a></li>
+                <li class="sns__item">
+                  <a href=""
+                    ><i
+                      class="fa-brands fa-facebook-f"
+                      aria-label="페이스북"
+                    ></i
+                  ></a>
+                </li>
+                <li class="sns__item">
+                  <a href=""
+                    ><i class="fa-solid fa-x" aria-label="x (트위터)"></i
+                  ></a>
+                </li>
+                <li class="sns__item">
+                  <a href=""
+                    ><i class="fa-solid fa-b" aria-label="블로그"></i
+                  ></a>
+                </li>
+                <li class="sns__item">
+                  <a href=""
+                    ><i class="fa-solid fa-comment" aria-label="카카오채널"></i
+                  ></a>
+                </li>
               </ul>
             </div>
             <div class="sns__bottom">
               <div class="sns__division youtube">
-                <a href="" class="sns__link">유튜브 채널 바로가기</a>
-                <div class="sns__thumbanil">
-                  <img src="" alt="" />
-                </div>
-                <div class="sns__info">
-                  <p class="sns__title">
-                    국립중앙도서관 IN MY BAG 👜✨투명 가방
-                  </p>
-                  <span class="sns__text">2026.06.19</span>
-                </div>
+                <a href="" class="sns__link"
+                  ><i class="fa-brands fa-youtube"></i>유튜브 채널 바로가기</a
+                >
+                <a href="" class="sns__link__content">
+                  <div class="sns__thumbanil">
+                    <img src="./Images/main/sns_thumbnail01.png" alt="" />
+                  </div>
+                  <div class="sns__info">
+                    <p class="sns__title">
+                      국립중앙도서관 IN MY BAG 👜✨투명 가방
+                    </p>
+                    <span class="sns__date">2026.06.19</span>
+                  </div>
+                </a>
               </div>
               <div class="sns__division instagram">
-                <a href="" class="sns__link">인스타그램 채널 바로가기</a>
-                <div class="sns__thumbanil">
-                  <img src="" alt="" />
-                </div>
-                <div class="sns__info">
-                  <p class="sns__title">국립중앙도서관 2026년 6월 책 속 문장</p>
-                  <span class="sns__text">2026.06.04</span>
-                </div>
+                <a href="" class="sns__link"
+                  ><i class="fa-brands fa-instagram"></i>인스타그램 채널
+                  바로가기</a
+                >
+                <a href="" class="sns__link__content">
+                  <div class="sns__thumbanil">
+                    <img src="./Images/main/sns_thumbnail02.png" alt="" />
+                  </div>
+                  <div class="sns__info">
+                    <p class="sns__title">
+                      국립중앙도서관 2026년 6월 책 속 문장
+                    </p>
+                    <span class="sns__date">2026.06.04</span>
+                  </div>
+                </a>
               </div>
             </div>
           </div>
@@ -1111,25 +1267,31 @@
       </main>
       <footer id="footer">
         <div class="footer__inner">
-          <img src="" alt="국립중앙도서관 로고" class="footer__logo" />
-          <p class="footer__address">
-            (06579) 서울특별시 서초구 반포대로 201 국립중앙도서관 (반포동)<br />
-            대표전화 02-590-0500 (운영시간: 09:00~18:00, 휴관일 / 공휴일
-            제외)<br />
-            팩스 02-590-0530
-          </p>
-          <div class="footer__link">
-            <a href="">개인정보처리방침</a>
-            <a href="">국립중앙도서관 윤리강령</a>
-            <a href="">도서관법령</a>
-            <a href="">이용봉사헌장</a>
-            <a href="">저작권정책</a>
+          <img
+            src="./Images/main/footer_logo.png"
+            alt="국립중앙도서관 로고"
+            class="footer__logo"
+          />
+          <div class="footer__content">
+            <p class="footer__address">
+              (06579) 서울특별시 서초구 반포대로 201 국립중앙도서관 (반포동)<br />
+              대표전화 02-590-0500 (운영시간: 09:00~18:00, 휴관일 / 공휴일
+              제외)<br />
+              팩스 02-590-0530
+            </p>
+            <div class="footer__link">
+              <a href="">개인정보처리방침</a>
+              <a href="">국립중앙도서관 윤리강령</a>
+              <a href="">도서관법령</a>
+              <a href="">이용봉사헌장</a>
+              <a href="">저작권정책</a>
+            </div>
           </div>
         </div>
       </footer>
     </div>
   </body>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="./JS/common.js"></script>
+  <script src="./JS/main.js"></script>
 </html>
-
-<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-<script src="./JS/main.js"></script>
