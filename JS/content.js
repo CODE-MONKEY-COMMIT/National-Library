@@ -1,4 +1,7 @@
-const businessHoursItems = document.querySelectorAll('.business-hours__title');
+// 콘텐츠 01 아코디언
+const businessHoursItems = document.querySelectorAll(
+  '.business-hours__box--title',
+);
 
 businessHoursItems.forEach((item) => {
   item.addEventListener('click', () => {
@@ -6,31 +9,31 @@ businessHoursItems.forEach((item) => {
     itemParent.classList.toggle('active');
   });
 });
-
-const viewButton = document.querySelectorAll('.book-content__middle__button');
+// 콘텐츠 02 갤러리 리스트 변환
+const viewButton = document.querySelectorAll('.middle-area__button');
 const galleryButton = document.querySelector(
-  '.book-content__middle__button.gallery-button',
+  '.middle-area__button.middle-area__button--gallery',
 );
 const listButton = document.querySelector(
-  '.book-content__middle__button.list-button',
+  '.middle-area__button.middle-area__button--list',
 );
-const bookContent = document.querySelector('.book-content__bottom');
+const bookContent = document.querySelector('.bottom-area');
 
 viewButton.forEach((item) => {
   item.addEventListener('click', (e) => {
     e.preventDefault();
 
     document
-      .querySelector('.book-content__middle__button.active')
-      .classList.remove('active');
-    item.classList.add('active');
+      .querySelector('.middle-area__button.middle-area__button--active')
+      .classList.remove('middle-area__button--active');
+    item.classList.add('middle-area__button--active');
 
-    if (galleryButton.classList.contains('active')) {
-      bookContent.classList.remove('list-type');
-      bookContent.classList.add('gallery-type');
-    } else if (listButton.classList.contains('active')) {
-      bookContent.classList.remove('gallery-type');
-      bookContent.classList.add('list-type');
+    if (galleryButton.classList.contains('middle-area__button--active')) {
+      bookContent.classList.remove('bottom-area--list');
+      bookContent.classList.add('bottom-area--gallery');
+    } else if (listButton.classList.contains('middle-area__button--active')) {
+      bookContent.classList.remove('bottom-area--gallery');
+      bookContent.classList.add('bottom-area--list');
     }
   });
 });

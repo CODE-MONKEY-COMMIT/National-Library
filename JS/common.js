@@ -1,28 +1,32 @@
 //2차 메뉴 선택
-const depth1Items = document.querySelectorAll('.gnb__depth1__item');
+const depth1Items = document.querySelectorAll('.depth1__item');
 depth1Items.forEach((item) => {
   item.addEventListener('mouseenter', () => {
     if (window.innerWidth <= 1024) return;
 
-    const firstHasItem = item.querySelector('.gnb__depth2__item.has');
+    const firstHasItem = item.querySelector(
+      '.gnb-depth2__item.gnb-depth2__item--has',
+    );
     if (!firstHasItem) return;
 
-    item.querySelectorAll('.gnb__depth2__item.has').forEach((el) => {
-      el.classList.remove('active');
-    });
+    item
+      .querySelectorAll('.gnb-depth2__item.gnb-depth2__item--has')
+      .forEach((el) => {
+        el.classList.remove('active');
+      });
     firstHasItem.classList.add('active');
   });
 });
 
 const depth2Links = document.querySelectorAll(
-  '.gnb__depth2__item.has > .gnb__depth2__link',
+  '.gnb-depth2__item.gnb-depth2__item--has > .gnb-depth2__link',
 );
 
 const updateActiveDepth2 = (link) => {
   if (window.innerWidth <= 1024) return;
-  const item = link.closest('.gnb__depth2__item');
+  const item = link.closest('.gnb-depth2__item');
   item.parentElement
-    .querySelectorAll('.gnb__depth2__item.has')
+    .querySelectorAll('.gnb-depth2__item.gnb-depth2__item--has')
     .forEach((el) => el.classList.remove('active'));
   item.classList.add('active');
 };

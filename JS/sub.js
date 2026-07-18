@@ -1,19 +1,19 @@
 // 사이드메뉴
-const sideMenuLinks = document.querySelectorAll('.side-menu__link__depth1');
+const sideMenuLinks = document.querySelectorAll('.side-menu__link');
 
 sideMenuLinks.forEach((link) => {
   link.addEventListener('click', (e) => {
     e.preventDefault();
 
-    const linkParent = link.closest('.side-menu__item__depth1');
-    const isActive = linkParent.classList.contains('active');
+    const linkParent = link.closest('.side-menu__item');
+    const isActive = linkParent.classList.contains('side-menu__item--active');
     const currentActive = document.querySelector(
-      '.side-menu__item__depth1.active',
+      '.side-menu__item.side-menu__item--active',
     );
 
     if (currentActive && currentActive !== linkParent) {
-      currentActive.classList.remove('active');
+      currentActive.classList.remove('side-menu__item--active');
     }
-    linkParent.classList.toggle('active');
+    linkParent.classList.toggle('side-menu__item--active');
   });
 });

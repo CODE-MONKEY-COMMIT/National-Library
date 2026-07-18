@@ -2,12 +2,12 @@
 const swiper = new Swiper('.visual__swiper', {
   loop: true,
   pagination: {
-    el: '.swiper-pagination',
+    el: '.visual__pagination',
     type: 'fraction',
   },
   navigation: {
-    nextEl: '.swiper-button-next',
-    prevEl: '.swiper-button-prev',
+    nextEl: '.visual__button--next',
+    prevEl: '.visual__button--prev',
   },
   autoplay: {
     delay: 5000,
@@ -118,15 +118,15 @@ const totalBooks = {
 };
 
 //dom
-const categoryItems = document.querySelectorAll('.books__category__item');
-const mainDetail = document.querySelector('.books__detail');
-const mainTitle = document.querySelector('.books__title');
-const mainWriter = document.querySelector('.books__writer');
-const mainText = document.querySelector('.books__text');
-const mainImg = document.querySelector('.book__3d__cover');
-const mainLink = document.querySelector('.books__more');
-const spine = document.querySelector('.spine');
-const selectorList = document.querySelector('.book__selector');
+const categoryItems = document.querySelectorAll('.books-category__item');
+const mainDetail = document.querySelector('.books-info__detail');
+const mainTitle = document.querySelector('.books-info__title');
+const mainWriter = document.querySelector('.books-info__writer');
+const mainText = document.querySelector('.books-info__text');
+const mainImg = document.querySelector('.book-3d__cover');
+const mainLink = document.querySelector('.books-info__more');
+const spine = document.querySelector('.books-3d__side--spine');
+const selectorList = document.querySelector('.book-selector');
 
 document.addEventListener('DOMContentLoaded', () => {
   loadSelectorList(totalBooks['신착자료'], '신착자료');
@@ -139,7 +139,7 @@ categoryItems.forEach((item) => {
     if (item.classList.contains('active')) return;
 
     document
-      .querySelector('.books__category__item.active')
+      .querySelector('.books-category__item.active')
       .classList.remove('active');
     item.classList.add('active');
 
@@ -158,11 +158,11 @@ const loadSelectorList = (books, categoryName) => {
 
   books.forEach((book, index) => {
     const li = document.createElement('li');
-    li.className = `book__selector__item ${index === 0 ? 'active' : ''}`;
+    li.className = `book-selector__item ${index === 0 ? 'active' : ''}`;
     li.innerHTML = `
       <a href="">
-        <p class="books__title2">${book.title}</p>
-        <p class="books__writer2">${book.writer}</p>
+        <p class="book-selector__title">${book.title}</p>
+        <p class="book-selector__writer">${book.writer}</p>
       </a>
     `;
 
@@ -170,7 +170,7 @@ const loadSelectorList = (books, categoryName) => {
       e.preventDefault();
 
       document
-        .querySelector('.book__selector__item.active')
+        .querySelector('.book-selector__item.active')
         .classList.remove('active');
       li.classList.add('active');
 
@@ -195,7 +195,7 @@ const boardClickEvent = () => {
   const boardBoxes = document.querySelectorAll('.board__content');
 
   boardBoxes.forEach((box) => {
-    const categories = box.querySelectorAll('.board__category__item');
+    const categories = box.querySelectorAll('.board__category-item');
     const panels = box.querySelectorAll('.board__panel');
 
     categories.forEach((category, index) => {
@@ -206,7 +206,7 @@ const boardClickEvent = () => {
         if (category.classList.contains('active')) return;
 
         box
-          .querySelector('.board__category__item.active')
+          .querySelector('.board__category-item.active')
           .classList.remove('active');
         category.classList.add('active');
 
